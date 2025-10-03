@@ -4,7 +4,6 @@ import logging
 
 LOG_FILE = "/tmp/system_log.txt"
 
-# Конфіг логування
 logging.basicConfig(
     filename=LOG_FILE,
     level=logging.INFO,
